@@ -82,7 +82,7 @@
 
 ```
 {
-    "status":"failed"
+    "status":"Failed"
 }
 ```
 
