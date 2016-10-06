@@ -29,7 +29,7 @@
 }
 ```
 
-查无此人则返回
+查无此人或者密码为空则返回
 
 ```
 {
@@ -47,14 +47,14 @@
 {
     "studentID":"学号",
     "pwd":"sha256密码",
-    "location":"校区",
-    "school":"学院",
+    "campus":"校区",
+    "school":"学院,网络空间安全学院，软件学院，数字媒体与艺术设计学院，公共管理学院",
     "name":"姓名",
-    "gender":"性别",
+    "gender":"性别，男，女",
     "contact":"联系方式",
-    "class":"班级",
+    "college_class":"班级",
     "title":"表演曲目",
-    "noMusic":"是否清唱,true, false",
+    "noMusic":"是否清唱,1, 0",
     "type":“是否团体,single, team",
     "teamName":"队名",
     "teamPeople":"参赛人数",
@@ -90,4 +90,4 @@
 
 ### file.php
 
-用于上传文件。会根据session中的token确定位置。文件保存位置会写入数据库中。成功返回`succeeded`，失败返回`failed`。
+用于上传文件。会根据session中的token确定位置。文件保存位置会写入数据库中。成功返回`Succeeded`，失败返回`Failed`。
